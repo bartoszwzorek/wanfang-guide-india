@@ -1,0 +1,10 @@
+{
+  "name": "WANFANG Pilot — podgląd",
+  "short_name": "Pilot",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101113",
+  "theme_color": "#101113",
+  "lang": "pl"
+}
