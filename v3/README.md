@@ -1,0 +1,3 @@
+# WANFANG Pilot 3.0
+A separate version of the local-first V2.1 panel. When reading, the top header and controls are hidden by default. The compact Menu button opens a temporary overlay; selecting a reading mode, changing controls, tapping outside, pressing Escape or scrolling closes it. Search and theme remain accessible from the menu. The lower navigation stays visible. No change to earlier versions.
+V3 has an independent IndexedDB store and service worker cache. Copy existing saved V2.1 data in the same browser, or import a full backup from V2.1/V2.0. All existing features including copy/reorder, paragraph highlights, logistics, cash, local files, notes, TTS, data portability and offline usage are retained. Public repository contains only the shell and demo.
